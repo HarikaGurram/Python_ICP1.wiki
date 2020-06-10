@@ -35,11 +35,11 @@ In Python 2, the xrange() is used for iterations.
 
 For reverse of a string i have deleted characters at index 3 and 4 positions, and move with the step -1, which means one step backwards.
 
- ![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/reverse_code.PNG)
+ ![](https://github.com/HarikaGurram/Python_ICP1/blob/master/reverse_code.PNG)
 
 **Output:**
  
-![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/reverse_output.PNG)
+![](https://github.com/HarikaGurram/Python_ICP1/blob/master/reverse_output.PNG)
 
 
 **Take two numbers from user and perform arithmetic operations on them.**
@@ -48,11 +48,11 @@ For reverse of a string i have deleted characters at index 3 and 4 positions, an
 
 Here i have taken 2 inputs from user and converted to integer, and performed arithmetic operations
 
-![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/arithmetic_code.PNG)
+![](https://github.com/HarikaGurram/Python_ICP1/blob/master/arithmetic_code.PNG)
  
 **Output:**
 
- ![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/arithmetic_output.PNG)
+ ![](https://github.com/HarikaGurram/Python_ICP1/blob/master/arithmetic_output.PNG)
 
 
 **3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex**
@@ -61,8 +61,8 @@ Here i have taken 2 inputs from user and converted to integer, and performed ari
 
 In this,i have taken sentence from user,and used replace function to replace each "python" string occurrences with "pythons" as shown in following screenshot
 
-![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/replace_code.PNG)
+![](https://github.com/HarikaGurram/Python_ICP1/blob/master/replace_code.PNG)
  
 **Output:**
  
-![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/replace_output.PNG)
+![](https://github.com/HarikaGurram/Python_ICP1/blob/master/replace_output.PNG)
