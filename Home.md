@@ -33,6 +33,8 @@ In Python 2, the xrange() is used for iterations.
 
 **Code:**
 
+For reverse of a string i have deleted characters at index 3 and 4 positions, and move with the step -1, which means one step backwards.
+
  ![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/reverse_code.PNG)
 
 **Output:**
@@ -44,6 +46,8 @@ In Python 2, the xrange() is used for iterations.
 
 **Code:**
 
+Here i have taken 2 inputs from user and converted to integer, and performed arithmetic operations
+
 ![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/arithmetic_code.PNG)
  
 **Output:**
@@ -54,6 +58,8 @@ In Python 2, the xrange() is used for iterations.
 **3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex**
 
 **Code:**
+
+In this,i have taken sentence from user,and used replace function to replace each "python" string occurrences with "pythons" as shown in following screenshot
 
 ![](https://github.com/HarikaGurram/ICP1_Screenshots/blob/master/replace_code.PNG)
  
